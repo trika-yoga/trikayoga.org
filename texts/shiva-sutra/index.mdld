@@ -34,7 +34,7 @@ Associates [consciousness] {+ty:terms/cEtanya .ty:Term ?tt:used} with [self] {+t
 *Jñānaṁ bandhaḥ ॥2॥* {tt:original @sa-Latn}  
 > The (limited or contracted) knowledge _(jñānam)_ (is) bondage _(bandhaḥ)_. {tt:translation @en}   
 
-Stanza [1.2] {label} mentions [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and [bondage] {+ty:terms/banDa .ty:Term ?tt:used}.  
+Mentions [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and [bondage] {+ty:terms/banDa .ty:Term ?tt:used}.  
 
 ---
 
@@ -42,7 +42,7 @@ Stanza [1.2] {label} mentions [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} an
 *Yonivargaḥ kalāśarīram ॥3॥* {tt:original @sa-Latn}  
 > The source _(yoni)_ (and her) progeny _(vargaḥ)_, (along with) that whose form _(śarīram)_ is activity _(kalā)_ (are also bondage). {tt:translation @en}  
 
-Stanza [1.3] {label} mentions [source] {+ty:terms/yoni .ty:Term ?tt:used}, [progeny] {+ty:terms/varga .ty:Term ?tt:used}, [body] {+ty:terms/SarIra .ty:Term ?tt:used}, and [activity] {+ty:terms/kalA .ty:Term ?tt:used}.  
+Mentions [source] {+ty:terms/yoni .ty:Term ?tt:used}, [progeny] {+ty:terms/varga .ty:Term ?tt:used}, [body] {+ty:terms/SarIra .ty:Term ?tt:used}, and [activity] {+ty:terms/kalA .ty:Term ?tt:used}.  
 
 ---
 
@@ -51,7 +51,7 @@ Stanza [1.3] {label} mentions [source] {+ty:terms/yoni .ty:Term ?tt:used}, [prog
 
 > The basis _(adhiṣṭhānam)_ of the (limited and contracted) knowledge _(jñāna)_ (is) the un-understood Mother _(mātṛkā)_. {tt:translation @en}
 
-Stanza [1.4] {label} explains connection between [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and its [basis] {+ty:terms/aDizWAna .ty:Term ?tt:used} - [matrika] {+ty:terms/mAtfkA .ty:Term ?tt:used}.
+Explains connection between [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and its [basis] {+ty:terms/aDizWAna .ty:Term ?tt:used} - [matrika] {+ty:terms/mAtfkA .ty:Term ?tt:used}.
 
 ---
 
