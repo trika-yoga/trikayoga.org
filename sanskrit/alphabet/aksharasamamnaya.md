@@ -70,7 +70,7 @@ Ending on *ṇ* in sutra 6: **aṇ (late)** {=gss:aR6 .tg:Pratyahara label} from
 [aś] {=gss:aS .tg:Pratyahara label @sa-Latn} — start {+gss:a1 ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
 [haś] {=gss:haS .tg:Pratyahara label @sa-Latn} — start {+gss:E4#c ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
 [vaś] {=gss:vaS .tg:Pratyahara label @sa-Latn} — start {+gss:h5#v ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
-[jhaś] {=gss:JhaS .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
+[jhaś] {=gss:JaS .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
 [jaś] {=gss:jaS .tg:Pratyahara label @sa-Latn} — start {+gss:G9#z9 ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
 [baś] {=gss:baS .tg:Pratyahara label @sa-Latn} — start {+gss:j10#b ?gss:startNode}, stop {+gss:j10#S10 ?gss:stopItMarker}.
 
@@ -80,13 +80,13 @@ Ending on *ṇ* in sutra 6: **aṇ (late)** {=gss:aR6 .tg:Pratyahara label} from
 ### 12. Ending in *y* (Sūtra 12 — `k12#y12`)
 [yay] {=gss:yay .tg:Pratyahara label @sa-Latn} — start {+gss:h5#y ?gss:startNode}, stop {+gss:k12#y12 ?gss:stopItMarker}.
 [may] {=gss:may .tg:Pratyahara label @sa-Latn} — start {+gss:l6#R6 ?gss:startNode}, stop {+gss:k12#y12 ?gss:stopItMarker}.
-[jhay] {=gss:Jhay .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:k12#y12 ?gss:stopItMarker}.
+[jhay] {=gss:Jay .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:k12#y12 ?gss:stopItMarker}.
 [khay] {=gss:Kay .tg:Pratyahara label @sa-Latn} — start {+gss:j10#S10 ?gss:startNode}, stop {+gss:k12#y12 ?gss:stopItMarker}.
 [cay] {=gss:cay .tg:Pratyahara label @sa-Latn} — start {+gss:K11#T ?gss:startNode}, stop {+gss:k12#y12 ?gss:stopItMarker}.
 
 ### 13. Ending in *r* (Sūtra 13 — `S13#r13`)
 [yar] {=gss:yar .tg:Pratyahara label @sa-Latn} — start {+gss:h5#y ?gss:startNode}, stop {+gss:S13#r13 ?gss:stopItMarker}.
-[jhar] {=gss:Jhar .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:S13#r13 ?gss:stopItMarker}.
+[jhar] {=gss:Jar .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:S13#r13 ?gss:stopItMarker}.
 [khar] {=gss:Kar .tg:Pratyahara label @sa-Latn} — start {+gss:j10#S10 ?gss:startNode}, stop {+gss:S13#r13 ?gss:stopItMarker}.
 [car] {=gss:car .tg:Pratyahara label @sa-Latn} — start {+gss:K11#T ?gss:startNode}, stop {+gss:S13#r13 ?gss:stopItMarker}.
 [śar] {=gss:Sar .tg:Pratyahara label @sa-Latn} — start {+gss:k12#y12 ?gss:startNode}, stop {+gss:S13#r13 ?gss:stopItMarker}.
@@ -96,7 +96,7 @@ Ending on *ṇ* in sutra 6: **aṇ (late)** {=gss:aR6 .tg:Pratyahara label} from
 [hal] {=gss:hal .tg:Pratyahara label @sa-Latn} — start {+gss:E4#c ?gss:startNode}, stop {+gss:h14#l14 ?gss:stopItMarker}.
 [val] {=gss:val .tg:Pratyahara label @sa-Latn} — start {+gss:h5#v ?gss:startNode}, stop {+gss:h14#l14 ?gss:stopItMarker}.
 [ral] {=gss:ral .tg:Pratyahara label @sa-Latn} — start {+gss:h5#r ?gss:startNode}, stop {+gss:h14#l14 ?gss:stopItMarker}.
-[jhal] {=gss:Jhal .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:h14#l14 ?gss:stopItMarker}.
+[jhal] {=gss:Jal .tg:Pratyahara label @sa-Latn} — start {+gss:Y7#m7 ?gss:startNode}, stop {+gss:h14#l14 ?gss:stopItMarker}.
 [śal] {=gss:Sal .tg:Pratyahara label @sa-Latn} — start {+gss:k12#y12 ?gss:startNode}, stop {+gss:h14#l14 ?gss:stopItMarker}.
 
 {=}
