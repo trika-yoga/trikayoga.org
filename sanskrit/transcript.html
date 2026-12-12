@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sanskrit Transliteration Helper</title>
+
+<!-- Import map: bare specifier -> CDN ESM bundle (jsDelivr +esm) -->
+<script type="importmap">
+{
+  "imports": {
+    "@indic-transliteration/sanscript": "https://cdn.jsdelivr.net/npm/@indic-transliteration/sanscript@1.3.7/+esm"
+  }
+}
+</script>
+
+<style>
+  :root { color-scheme: light dark; --bd:#8884; --ac:#7c5cff; }
+  * { box-sizing: border-box; }
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 1.5rem; max-width: 900px; margin-inline: auto; }
+  h1 { font-size: 1.3rem; margin: 0 0 .25rem; }
+  p.sub { margin: 0 0 1rem; opacity: .7; font-size: .9rem; }
+  .row { display: flex; gap: .75rem; flex-wrap: wrap; align-items: end; margin-bottom: .75rem; }
+  label { display: flex; flex-direction: column; gap: .25rem; font-size: .8rem; opacity: .85; }
+  select, textarea, button { font: inherit; }
+  select { padding: .4rem .5rem; border: 1px solid var(--bd); border-radius: .5rem; background: transparent; color: inherit; }
+  textarea { width: 100%; min-height: 7rem; padding: .7rem; border: 1px solid var(--bd); border-radius: .6rem; background: transparent; color: inherit; resize: vertical; }
+  #out { white-space: pre-wrap; padding: .7rem; border: 1px solid var(--bd); border-radius: .6rem; min-height: 7rem; font-size: 1.15rem; }
+  .dev { font-family: "Noto Sans Devanagari", "Nirmala UI", sans-serif; }
+  button { padding: .45rem .8rem; border: 1px solid var(--bd); border-radius: .5rem; background: var(--ac); color: #fff; cursor: pointer; }
+  button.ghost { background: transparent; color: inherit; }
+  .opts { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .85rem; align-items: center; }
+  .opts label { flex-direction: row; align-items: center; gap: .35rem; }
+  .status { font-size: .8rem; opacity: .7; margin-top: .5rem; }
+  .grid { display: grid; gap: .75rem; }
+  @media (min-width: 720px){ .grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+  <h1>Sanskrit Transliteration Helper</h1>
+  <p class="sub">Powered by <code>@indic-transliteration/sanscript</code> via CDN import map. Type or paste; conversion is live.</p>
+
+  <div class="row">
+    <label>From <select id="from"></select></label>
+    <button id="swap" class="ghost" title="Swap schemes">⇄ swap</button>
+    <label>To <select id="to"></select></label>
+    <button id="copy" class="ghost">Copy output</button>
+  </div>
+
+  <div class="opts">
+    <label><input type="checkbox" id="syncope"> schwa syncope (Hindi-style)</label>
+    <label><input type="checkbox" id="sgml"> skip SGML tags</label>
+    <span>Tip: wrap text in <code>##…##</code> to leave it untransliterated.</span>
+  </div>
+
+  <div class="grid" style="margin-top:.75rem">
+    <label>Input
+      <textarea id="in" placeholder="e.g. caitanyamātmā (iast) or चैतन्यमात्मा (devanagari)">caitanyamātmā</textarea>
+    </label>
+    <label>Output <div id="out" class="dev"></div></label>
+  </div>
+
+  <div class="status" id="status">loading library…</div>
+
+<script type="module">
+  import Sanscript from '@indic-transliteration/sanscript';
+
+  const SCHEMES = [
+    ['iast', 'IAST (International Alphabet)'],
+    ['slp1', 'SLP1 (Sanskrit Library Phonetic)'],
+    ['hk', 'Harvard-Kyoto'],
+    ['itrans', 'ITRANS'],
+    ['velthuis', 'Velthuis'],
+    ['wx', 'WX'],
+    ['kolkata_v2', 'National Library (Kolkata)'],
+    ['iso', 'ISO 15919'],
+    ['devanagari', 'Devanagari (देवनागरी)'],
+    ['bengali', 'Bengali (বাংলা)'],
+    ['gujarati', 'Gujarati (ગુજરાતી)'],
+    ['gurmukhi', 'Gurmukhi (ਗੁਰਮੁਖੀ)'],
+    ['kannada', 'Kannada (ಕನ್ನಡ)'],
+    ['malayalam', 'Malayalam (മലയാളം)'],
+    ['oriya', 'Odia (ଓଡ଼ିଆ)'],
+    ['tamil', 'Tamil (தமிழ்)'],
+    ['telugu', 'Telugu (తెలుగు)'],
+    ['sinhala', 'Sinhala (සිංහල)'],
+    ['tibetan', 'Tibetan (བོད་ཡིག)'],
+  ];
+
+  const $ = id => document.getElementById(id);
+  const fromSel = $('from'), toSel = $('to'), input = $('in'), out = $('out'), status = $('status');
+
+  // Guard against scheme-name drift across versions: only offer what this build actually has.
+  const available = Sanscript.schemes || {};
+  for (const [val, name] of SCHEMES.filter(([v]) => available[v])) {
+    fromSel.add(new Option(name, val));
+    toSel.add(new Option(name, val));
+  }
+  fromSel.value = 'iast';
+  toSel.value = 'devanagari';
+
+  function convert() {
+    const opts = { syncope: $('syncope').checked, skip_sgml: $('sgml').checked };
+    try {
+      out.textContent = Sanscript.t(input.value, fromSel.value, toSel.value, opts);
+      out.classList.toggle('dev', /devanagari|bengali|gujarati|gurmukhi|kannada|malayalam|oriya|tamil|telugu|sinhala|tibetan/.test(toSel.value));
+      status.textContent = `${input.value.length} chars · ${fromSel.value} → ${toSel.value}`;
+    } catch (e) {
+      out.textContent = '';
+      status.textContent = 'Error: ' + e.message;
+    }
+  }
+
+  input.addEventListener('input', convert);
+  fromSel.addEventListener('change', convert);
+  toSel.addEventListener('change', convert);
+  $('syncope').addEventListener('change', convert);
+  $('sgml').addEventListener('change', convert);
+  $('swap').addEventListener('click', () => {
+    const a = fromSel.value; fromSel.value = toSel.value; toSel.value = a;
+    input.value = out.textContent; convert();
+  });
+  $('copy').addEventListener('click', async () => {
+    await navigator.clipboard.writeText(out.textContent);
+    status.textContent = 'Copied ✓';
+  });
+
+  status.textContent = 'Ready · sanscript loaded';
+  convert();
+</script>
+</body>
+</html>
