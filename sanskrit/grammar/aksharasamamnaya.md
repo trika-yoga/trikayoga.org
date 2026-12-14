@@ -5,7 +5,7 @@
 
 **Aṣṭādhyāyī** {=tg:awWADyAyI .prov:Entity label @sa-Latn}
 
-**Akṣarasamāmnāya** {=gss:akzarasamAmnAya .prov:Entity ? label @sa-Latn}
+**Akṣarasamāmnāya** {=gss:akzarasamAmnAya .prov:Entity ?ty:texts/isPartOf label @sa-Latn}
 
 <https://www.youtube.com/watch?v=iii5D6SNkBM> {?seeAlso}
 
@@ -37,3 +37,4 @@
 
 [14.] {=gss:h14 ?rdf:rest} [ha] {+tp:h ?rdf:first}[,] {=gss:h14#l ?rdf:rest} *l* {+gss:h14#l14 .gss:Stop ?rdf:first label @sa-Latn}[.] {=rdf:nil ?rdf:rest} 
 {=}
+

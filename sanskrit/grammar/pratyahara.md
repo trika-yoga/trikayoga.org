@@ -3,7 +3,13 @@
 [tp] <ty:phonemes/>
 [gss] <tg:awWADyAyI/>
 
-At the end of each sutra, the **stop-it** {=gss:Stop .Class label} is added to the last consonant. Then they are used as the *stop-it marker* {=gss:stopItMarker .rdf:Property !range label} to mark the end of a **Pratyāhāra** {=tg:Pratyahara .Class ?domain label} - `A group of consonants that share a common stop-it marker.` {comment}
+## Pratyahara
+
+At the end of each sutra, the **stop-it** {=gss:Stop .Class label} is added to the last consonant. Then they are used as the *stop-it marker* {=gss:stopItMarker .rdf:Property !range label} to mark the end of a **Pratyāhāra** {=tg:Pratyahara .Class ?domain label} - `An abbreviated phoneme-class symbol denoting a contiguous slice of the Śivasūtras from an initial sound up to a stop-it marker.` {comment}
+
+**Pratyahara Shape** {=gss:pratyaharaShape .sh:NodeShape label} expects each [pratyahara] {+tg:Pratyahara ?sh:targetClass} to have a [start] {+gss:startRule ?sh:property sh:name} and an [end] {+gss:endRule ?sh:property sh:name}. **Starts on phoneme** {=gss:startRule .sh:PropertyShape label} expects exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} [start] {+gss:startNode ?sh:path}, would report `Pratyahara must have a single start` {sh:message}. **Ends on stop** {=gss:endRule .sh:PropertyShape label} expects exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} [end] {+gss:stopItMarker ?sh:path}, would report `Pratyahara must have a single end` {sh:message}.
+
+## 14 groups of shorthands
 
 Ending on *ṇ* in sutra 1: **aṇ (early)** {=gss:aR1 .tg:Pratyahara label} from [a] {+gss:a1 ?gss:startNode} to [ṇ] {+gss:a1#R ?gss:stopItMarker}. 
 
@@ -34,3 +40,5 @@ Ending on *r* in sutra 13: **yar** {=gss:yar .tg:Pratyahara label @sa-Latn} from
 Ending on *l* in sutra 14: **al** {=gss:al .tg:Pratyahara label @sa-Latn} from [a] {+gss:a1 ?gss:startNode} to [l] {+gss:h14#l14 ?gss:stopItMarker}. **hal** {=gss:hal .tg:Pratyahara label @sa-Latn} from [ha] {+gss:h5 ?gss:startNode} to [l] {+gss:h14#l14 ?gss:stopItMarker}. **val** {=gss:val .tg:Pratyahara label @sa-Latn} from [va] {+gss:h5#v ?gss:startNode} to [l] {+gss:h14#l14 ?gss:stopItMarker}. **ral** {=gss:ral .tg:Pratyahara label @sa-Latn} from [ra] {+gss:h5#r ?gss:startNode} to [l] {+gss:h14#l14 ?gss:stopItMarker}. **jhal** {=gss:Jal .tg:Pratyahara label @sa-Latn} from [jha] {+gss:J8 ?gss:startNode} to [l] {+gss:h14#l14 ?gss:stopItMarker}. **śal** {=gss:Sal .tg:Pratyahara label @sa-Latn} from [ś] {+gss:S13 ?gss:startNode} to [l] {+gss:h14#l14 ?gss:stopItMarker}.
 
 {=}
+
+
