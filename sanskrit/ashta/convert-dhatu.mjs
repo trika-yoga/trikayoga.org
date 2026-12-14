@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency Dhātupāṭha TSV/CSV → MD-LD converter
+ * Dhātupāṭha TSV → MD-LD converter with IAST + Devanagari enrichment
  * 
  * Usage: node convert-dhatu.mjs dhatupatha.csv > dhatupatha.md
- * Requires: mdld-parse (npm install mdld-parse)
+ * Requires: mdld-parse, @indic-transliteration/sanscript
  */
 
 import { readFileSync } from 'node:fs';
 import { generate, DataFactory } from 'mdld-parse';
+import Sanscript from '@indic-transliteration/sanscript';
 
 // ─── Configuration ───────────────────────────────────────────────
 const BASE = 'https://trikayoga.org/';
@@ -44,16 +45,34 @@ class QuadStore {
     }
 }
 
-// ─── Core Logic ──────────────────────────────────────────────────
+// ─── Transliteration Helpers ────────────────────────────────────
 function cleanSlp1(raw) {
     return raw.replace(SLP1_DIACRITICS, '');
 }
 
+function slp1ToIast(slp1) {
+    if (!slp1) return '';
+    try {
+        return Sanscript.t(slp1, 'slp1', 'iast');
+    } catch {
+        return slp1; // fallback to raw cleaned form
+    }
+}
+
+function slp1ToDevanagari(slp1) {
+    if (!slp1) return '';
+    try {
+        return Sanscript.t(slp1, 'slp1', 'devanagari');
+    } catch {
+        return slp1;
+    }
+}
+
+// ─── Parsing ─────────────────────────────────────────────────────
 function parseDhatuFile(text) {
     const lines = text.trim().split(/\r?\n/);
     if (lines.length < 2) return [];
 
-    // Auto-detect delimiter: if header contains tabs, use tab; otherwise comma
     const delimiter = lines[0].includes('\t') ? '\t' : ',';
     console.error(`Detected delimiter: ${delimiter === '\t' ? 'TAB (TSV)' : 'COMMA (CSV)'}`);
 
@@ -67,10 +86,8 @@ function parseDhatuFile(text) {
 
         const code = parts[0].trim();
         const dhatu = parts[1].trim();
-        // Rejoin remaining parts in case artha contained the delimiter
         const artha = parts.slice(2).join(delimiter).trim();
 
-        // Skip placeholder/empty rows
         if (!code || !dhatu || code === '-' || dhatu === '-') continue;
 
         rows.push({ code, dhatu, artha });
@@ -78,6 +95,7 @@ function parseDhatuFile(text) {
     return rows;
 }
 
+// ─── Quad Building ──────────────────────────────────────────────
 function buildQuads(rows) {
     const store = new QuadStore();
     const iriTracker = new Map();
@@ -99,10 +117,13 @@ function buildQuads(rows) {
         store.addLang(gIri, 'http://www.w3.org/2000/01/rdf-schema#label', name, 'sa-Latn');
     }
 
+    let transliterated = 0;
+
     for (const row of rows) {
         const gana = row.code.substring(0, 2);
         const cleaned = cleanSlp1(row.dhatu);
 
+        // Collision-free IRI minting
         let dhatuIri;
         if (!iriTracker.has(cleaned)) {
             dhatuIri = `${NS.td}${cleaned}`;
@@ -111,14 +132,30 @@ function buildQuads(rows) {
             dhatuIri = `${NS.td}${cleaned}#gaRa/${gana}`;
         }
 
+        // Core triples
         store.add(dhatuIri, 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type', `${NS.tg}DAtu`);
-        store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', cleaned, 'sa-Latn');
         store.addLang(dhatuIri, `${NS.tg}upadeSa`, row.dhatu, 'sa-Latn');
-        store.addLang(dhatuIri, `${NS.tg}krama`, row.code, 'sa-Latn');
-        store.addLang(dhatuIri, `${NS.tg}arTa`, row.artha, 'sa-Latn');
+        store.addLang(dhatuIri, `${NS.tg}krama`, row.code);
+        store.add(dhatuIri, `${NS.tg}arTa`, `${NS.tg}arTa/${row.artha}`);
         store.add(dhatuIri, `${NS.tg}gaRa`, `${NS.td}gaRa/${gana}`);
+
+        // Clean SLP1 stem as primary label
+        store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', cleaned, 'sa-Latn');
+
+        // ── Enrichment: IAST + Devanagari ──
+        const iast = slp1ToIast(cleaned);
+        const deva = slp1ToDevanagari(cleaned);
+
+        if (iast && iast !== cleaned) {
+            store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', iast, 'sa-IAST');
+            transliterated++;
+        }
+        if (deva) {
+            store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', deva, 'sa');
+        }
     }
 
+    console.error(`✨ Transliterated ${transliterated} roots to IAST + Devanagari`);
     return store.quads;
 }
 
@@ -134,7 +171,7 @@ const rows = parseDhatuFile(rawText);
 console.error(`✅ Parsed ${rows.length} dhātus from ${filePath}`);
 
 if (rows.length === 0) {
-    console.error('❌ No valid rows found. Check file encoding and delimiter.');
+    console.error('❌ No valid rows found.');
     process.exit(1);
 }
 
@@ -152,6 +189,7 @@ const { text } = generate({
         rdfs: 'http://www.w3.org/2000/01/rdf-schema#',
     },
     primarySubject: `${NS.tg}DAtupAWa`,
+    lang: 'sa'
 });
 
 process.stdout.write(text);
