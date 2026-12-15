@@ -1,0 +1,11 @@
+﻿Devanagari,IAST,SLP1,Notes
+अ आ इ ई उ ऊ,a ā i ī u ū,a A i I u U,Vowels: capital = long
+ऋ ॠ ऌ ॡ,ṛ ṝ ḷ ḹ,f F x X,Retroflex/lateral vowels
+ए ऐ ओ औ,e ai o au,e E o O,Diphthongs: capital = ai/au
+क ख ग घ ङ,k kh g gh ṅ,k K g G N,Velars
+च छ ज झ ञ,c ch j jh ñ,c C j J Y,Palatals
+ट ठ ड ढ ण,ṭ ṭh ḍ ḍh ṇ,w W q Q R,Retroflexes (unique!)
+त थ द ध न,t th d dh n,t T d D n,Dentals
+प फ ब भ म,p ph b bh m,p P b B m,Labials
+श ष स ह,ś ṣ s h,S z s h,"Sibilants (note: S=ś, z=ṣ)"
+ं ः ऽ,ṃ ḥ ',M H a,"Anusvāra, visarga, avagraha"

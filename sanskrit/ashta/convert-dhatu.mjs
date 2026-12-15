@@ -7,7 +7,7 @@
  */
 
 import { readFileSync } from 'node:fs';
-import { generate, DataFactory } from 'mdld-parse';
+import { generate, DataFactory, Store } from 'mdld-parse';
 import Sanscript from '@indic-transliteration/sanscript';
 
 // ─── Configuration ───────────────────────────────────────────────
@@ -17,6 +17,9 @@ const NS = {
     tg: `${BASE}grammar/`,
     td: `${BASE}grammar/DAtupAWa/`,
 };
+
+const RDFS_LABEL = 'http://www.w3.org/2000/01/rdf-schema#label'
+const RDF_TYPE = 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type'
 
 const SLP1_DIACRITICS = /[~\\^]/g;
 const df = DataFactory;
@@ -101,9 +104,9 @@ function buildQuads(rows) {
     const iriTracker = new Map();
 
     // Document-level declarations
-    store.add(`${NS.ty}`, 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type', 'http://www.w3.org/ns/prov#Entity');
-    store.add(`${NS.tg}DAtupAWa`, 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type', 'http://www.w3.org/ns/prov#Entity');
-    store.addLang(`${NS.tg}DAtupAWa`, 'http://www.w3.org/2000/01/rdf-schema#label', 'Dhātupāṭha', 'sa-Latn');
+    store.add(`${NS.ty}`, RDF_TYPE, 'http://www.w3.org/ns/prov#Entity');
+    store.add(`${NS.tg}DAtupAWa`, RDF_TYPE, 'http://www.w3.org/ns/prov#Entity');
+    store.addLang(`${NS.tg}DAtupAWa`, RDFS_LABEL, 'Dhātupāṭha', 'sa-Latn');
 
     const ganaNames = {
         '01': 'BvAdi', '02': 'AdAdi', '03': 'JuhotyAdi', '04': 'DivAdi',
@@ -113,8 +116,8 @@ function buildQuads(rows) {
 
     for (const [num, name] of Object.entries(ganaNames)) {
         const gIri = `${NS.td}gaRa/${num}`;
-        store.add(gIri, 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type', `${NS.tg}gaRa`);
-        store.addLang(gIri, 'http://www.w3.org/2000/01/rdf-schema#label', name, 'sa-Latn');
+        store.add(gIri, RDF_TYPE, `${NS.td}gaRa`);
+        store.addLang(gIri, RDFS_LABEL, name, 'sa-Latn');
     }
 
     let transliterated = 0;
@@ -133,25 +136,27 @@ function buildQuads(rows) {
         }
 
         // Core triples
-        store.add(dhatuIri, 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type', `${NS.tg}DAtu`);
-        store.addLang(dhatuIri, `${NS.tg}upadeSa`, row.dhatu, 'sa-Latn');
-        store.addLang(dhatuIri, `${NS.tg}krama`, row.code);
-        store.add(dhatuIri, `${NS.tg}arTa`, `${NS.tg}arTa/${row.artha}`);
-        store.add(dhatuIri, `${NS.tg}gaRa`, `${NS.td}gaRa/${gana}`);
+        store.add(dhatuIri, RDF_TYPE, `${NS.td}DAtu`);
+        store.addLang(dhatuIri, `${NS.td}upadeSa`, row.dhatu, 'sa-Latn');
+        store.add(dhatuIri, `${NS.td}krama`, `${NS.td}${row.code}`);
+        store.add(dhatuIri, `${NS.td}arTa`, `${NS.td}arTa/${row.artha.replaceAll(' ', '_')}`);
+        store.add(dhatuIri, `${NS.td}gaRa`, `${NS.td}gaRa/${gana}`);
 
-        // Clean SLP1 stem as primary label
-        store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', cleaned, 'sa-Latn');
+        if (!store.quads.find(q => q.subject.value == dhatuIri && q.predicate.value == RDFS_LABEL)) {
+            store.addLang(dhatuIri, RDFS_LABEL, cleaned, 'sa-Latn');
+        }
+
 
         // ── Enrichment: IAST + Devanagari ──
         const iast = slp1ToIast(cleaned);
         const deva = slp1ToDevanagari(cleaned);
 
         if (iast && iast !== cleaned) {
-            store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', iast, 'sa-IAST');
+            store.addLang(dhatuIri, RDFS_LABEL, iast, 'sa-IAST');
             transliterated++;
         }
         if (deva) {
-            store.addLang(dhatuIri, 'http://www.w3.org/2000/01/rdf-schema#label', deva, 'sa');
+            store.addLang(dhatuIri, RDFS_LABEL, deva, 'sa');
         }
     }
 
