@@ -13,8 +13,10 @@ import Sanscript from '@indic-transliteration/sanscript';
 // ─── Configuration ───────────────────────────────────────────────
 const NS = {
   tg: 'https://trikayoga.org/grammar/',
+  td: 'https://trikayoga.org/grammar/DAtupAWa/',
+  tda: 'https://trikayoga.org/grammar/DAtupAWa/arTa/',
 };
-const ARTHA_PREFIX = `${NS.tg}arTa/`;
+const ARTHA_PREFIX = NS.tda;
 const df = DataFactory;
 
 // ─── Transliteration ────────────────────────────────────────────
@@ -46,9 +48,9 @@ const arthaMap = new Map(); // iri → slp1 value
 for (const q of quads) {
   const pred = q.predicate.value;
   const obj = q.object;
-  
-  // Match tg:arTa object links (the +tg:arTa/X pattern produces named nodes)
-  if (pred === `${NS.tg}arTa` && obj.termType === 'NamedNode' && obj.value.startsWith(ARTHA_PREFIX)) {
+
+  // Match td:arTa object links ({+td:arTa/X ?td:arTa} syntax)
+  if (pred === `${NS.td}arTa` && obj.termType === 'NamedNode' && obj.value.startsWith(ARTHA_PREFIX)) {
     const iri = obj.value;
     if (!arthaMap.has(iri)) {
       // The fragment after arTa/ IS the SLP1 form
@@ -61,25 +63,22 @@ for (const q of quads) {
 console.error(`Found ${arthaMap.size} unique artha entities`);
 
 if (arthaMap.size === 0) {
-  console.error('❌ No arTa links found. Check that dhatupatha.md uses {+tg:arTa/X ?tg:arTa} syntax.');
+  console.error('❌ No arTa links found. Check that dhatupatha.md uses {+td:arTa/X ?td:arTa} syntax.');
   process.exit(1);
 }
 
 // ── Build quads for arthas.md ──
 const arthaQuads = [];
 
-// Document-level prefix declaration
-// (generate() will emit [tg] <...> automatically from context)
-
 for (const [iri, slp1] of [...arthaMap.entries()].sort((a, b) => a[1].localeCompare(b[1]))) {
   const iast = slp1ToIast(slp1);
   const deva = slp1ToDevanagari(slp1);
 
-  // rdf:type
+  // rdf:type — arthas live under td: namespace
   arthaQuads.push(df.quad(
     df.namedNode(iri),
     df.namedNode('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'),
-    df.namedNode(`${NS.tg}arTa`)
+    df.namedNode(`${NS.td}arTa`)
   ));
 
   // rdfs:label @sa-Latn (SLP1 — primary, matches IRI fragment)
@@ -106,13 +105,6 @@ for (const [iri, slp1] of [...arthaMap.entries()].sort((a, b) => a[1].localeComp
       df.literal(deva, 'sa')
     ));
   }
-
-  // skos:definition @en — placeholder for manual authoring
-  arthaQuads.push(df.quad(
-    df.namedNode(iri),
-    df.namedNode('http://www.w3.org/2004/02/skos/core#definition'),
-    df.literal('', 'en')
-  ));
 }
 
 console.error(`Built ${arthaQuads.length} quads for arthas.md`);
@@ -122,10 +114,9 @@ const { text: output } = generate({
   quads: arthaQuads,
   context: {
     tg: NS.tg,
-    rdf: 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
-    rdfs: 'http://www.w3.org/2000/01/rdf-schema#',
-    skos: 'http://www.w3.org/2004/02/skos/core#',
+    td: NS.td,
   },
+  lang: 'sa',
 });
 
 process.stdout.write(output);

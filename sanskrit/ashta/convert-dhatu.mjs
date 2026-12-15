@@ -138,7 +138,7 @@ function buildQuads(rows) {
         // Core triples
         store.add(dhatuIri, RDF_TYPE, `${NS.td}DAtu`);
         store.addLang(dhatuIri, `${NS.td}upadeSa`, row.dhatu, 'sa-Latn');
-        store.add(dhatuIri, `${NS.td}krama`, `${NS.td}${row.code}`);
+        store.add(dhatuIri, `${NS.td}krama`, `${NS.td}sutra/${row.code}`);
         store.add(dhatuIri, `${NS.td}arTa`, `${NS.td}arTa/${row.artha.replaceAll(' ', '_')}`);
         store.add(dhatuIri, `${NS.td}gaRa`, `${NS.td}gaRa/${gana}`);
 
@@ -189,9 +189,6 @@ const { text } = generate({
         ty: NS.ty,
         tg: NS.tg,
         td: NS.td,
-        prov: 'http://www.w3.org/ns/prov#',
-        rdf: 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
-        rdfs: 'http://www.w3.org/2000/01/rdf-schema#',
     },
     primarySubject: `${NS.tg}DAtupAWa`,
     lang: 'sa'
@@ -199,3 +196,10 @@ const { text } = generate({
 
 process.stdout.write(text);
 console.error(`📝 Generated ${text.length} chars of MD-LD`);
+
+/*
+[ty] <https://trikayoga.org/>
+[tg] <ty:grammar/>
+[td] <tg:DAtupAWa/>
+[tga] <tg:azwADyAyI/>
+*/
