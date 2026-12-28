@@ -23,51 +23,44 @@ Includes stanzas: [1.1] {+sss:1-1 ?tt:isPartOf label}, [1.2] {+sss:1-2 ?tt:isPar
 
 ---
 
-**चैतन्यमात्मा ॥१॥** {=sss:1-1 .ss:Stanza tt:original ?tt:startsWith @sa}  
-*Caitanyamātmā ॥1॥* {tt:transcription @sa-Latn}  
+## चैतन्यमात्मा ॥१॥ {=sss:1-1 .ss:Stanza tt:original ?tt:startsWith @sa}  
+`Caitanyamātmā ॥1॥` {tt:transcription @sa-Latn}  
+
 > Consciousness which is omniscient and omnipotent _(caitanyam)_ (is) the Self or true nature of Reality _(ātmā)_. {tt:translation @en}  
 
 Equates [consciousness] {+ty:terms/cEtanya .ty:Term ?tt:used label} with [self] {+ty:terms/Atman .ty:Term ?tt:used label}.  
 
 ~~~md {tg:analysis}
-[Uses] {=#cEtanya .tg:Usage ?tg:usage label} [caitanyam] {+ty:terms/cEtanya .ty:Term  ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label} case and [also] {=sss:1-1} [uses] {=#Atman .tg:Usage ?tg:usage label} [ātmā] {+ty:terms/Atman .ty:Term ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label}. So together they form an [apposition] {=#apposition .tg:Samanadhikarana label} of [first] {+#cETanya ?tg:used} and [second] {+#Atman ?tg:used} that equates [consciousness] {+ty:terms/cEtanya ?tg:source} with [self] {+ty:terms/Atman ?tg:target}.
+[Uses] {=sss:1-1#cEtanya .tg:Usage ?tg:usage label} [caitanyam] {+ty:terms/cEtanya .ty:Term  ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label} case and [also] {=sss:1-1} [uses] {=sss:1-1#Atman .tg:Usage ?tg:usage label} [ātmā] {+ty:terms/Atman .ty:Term ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label}. So together they form an [apposition] {=sss:1-1#apposition .tg:Samanadhikarana label} of [first] {+sss:1-1#cETanya ?tg:used} and [second] {+sss:1-1#Atman ?tg:used} that equates [consciousness] {+ty:terms/cEtanya ?tg:source} with [self] {+ty:terms/Atman ?tg:target}.
 ~~~
 
-{=sss:1-1}
+## ज्ञानं बन्धः ॥२॥ {=sss:1-2 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
+`Jñānaṁ bandhaḥ ॥2॥` {tt:transcription @sa-Latn}  
 
-**ज्ञानं बन्धः ॥२॥** {=sss:1-2 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
-*Jñānaṁ bandhaḥ ॥2॥* {tt:transcription @sa-Latn}  
 > The (limited or contracted) knowledge _(jñānam)_ (is) bondage _(bandhaḥ)_. {tt:translation @en}   
 
 Mentions [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and [bondage] {+ty:terms/banDa .ty:Term ?tt:used}.  
 
-{=sss:1-2}
+## योनिवर्गः कलाशरीरम् ॥३॥ {=sss:1-3 .ss:Stanza  ?tt:isFollowedBy tt:original @sa}  
+`Yonivargaḥ kalāśarīram ॥3॥` {tt:transcription @sa-Latn}  
 
-**योनिवर्गः कलाशरीरम् ॥३॥** {=sss:1-3 .ss:Stanza  ?tt:isFollowedBy tt:original @sa}  
-*Yonivargaḥ kalāśarīram ॥3॥* {tt:transcription @sa-Latn}  
 > The source _(yoni)_ (and her) progeny _(vargaḥ)_, (along with) that whose form _(śarīram)_ is activity _(kalā)_ (are also bondage). {tt:translation @en}  
 
 Mentions [source] {+ty:terms/yoni .ty:Term ?tt:used}, [progeny] {+ty:terms/varga .ty:Term ?tt:used}, [body] {+ty:terms/SarIra .ty:Term ?tt:used}, and [activity] {+ty:terms/kalA .ty:Term ?tt:used}.  
 
-{=sss:1-3}
-
-**ज्ञानाधिष्ठानं मातृका ॥४॥** {=sss:1-4 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
-*Jñānādhiṣṭhānaṁ mātṛkā ॥4॥* {tt:transcription @sa-Latn}  
+## ज्ञानाधिष्ठानं मातृका ॥४॥ {=sss:1-4 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
+`Jñānādhiṣṭhānaṁ mātṛkā ॥4॥` {tt:transcription @sa-Latn}  
 
 > The basis _(adhiṣṭhānam)_ of the (limited and contracted) knowledge _(jñāna)_ (is) the un-understood Mother _(mātṛkā)_. {tt:translation @en}
 
 Explains connection between [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and its [basis] {+ty:terms/aDizWAna .ty:Term ?tt:used} - [matrika] {+ty:terms/mAtfkA .ty:Term ?tt:used}.
 
-{=sss:1-4}
-
-**उद्यमो भैरवः ॥५॥**  {=sss:1-5 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
-*Udyamo bhairavaḥ ॥5॥* {tt:transcription @sa-Latn}  
+## उद्यमो भैरवः ॥५॥  {=sss:1-5 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
+`Udyamo bhairavaḥ ॥5॥` {tt:transcription @sa-Latn}  
 
 > Bhairava --Supreme Being-- _(bhairavaḥ)_ (is) a sudden flash or elevation of divine Consciousness _(udyamaḥ)_. {tt:translation @en}
 
 Connects [bhairava] {+ty:terms/BErava .ty:Term ?tt:used} with [udyama] {+ty:terms/udyama .ty:Term ?tt:used}.
-
-{=sss:1-5}
 
 :::
 
