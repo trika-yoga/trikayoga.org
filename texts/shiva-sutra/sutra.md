@@ -14,9 +14,14 @@ The text contains 3 major parts called *Upaya* {+ss:Upaya .Class label}: *Shambh
 
 Each *Upaya* contains several texts - *Stanza* {+ss:Stanza .Class label} - that are numbered sequentially and contain the [original] {+tt:original .rdf:Property label} in both Sanskrit and IAST transliteration of the sutra along with its [translation] {+tt:translation .rdf:Property label}.
 
-## Shambhava Upaya {=ss:shambhava-upaya .ss:Upaya label}
-`शाम्भवोपाय` {label @sa} - `Śāmbhavopāya` {label @sa-Latn}  
+## Stanzas {=ss:stanzas .sh:NodeShape label}
+Every [stanza] {+ss:Stanza ?sh:targetClass} must have a [label] {+#label ?sh:property sh:name}
 
+**Label is the number** {=#label .sh:PropertyShape label} expects a [label] {+label ?sh:path} - exactly [1] {sh:minCount sh:maxCount ^^xsd:integer}.
+
+## Shambhava Upaya {=ss:shambhava-upaya .ss:Upaya label}
+
+`शाम्भवोपाय` {label @sa} - `Śāmbhavopāya` {label @sa-Latn}  
 > Method based on Shiva's viewpoint {comment}. 
 
 Includes stanzas: [1.1] {+sss:1-1 ?tt:isPartOf label}, [1.2] {+sss:1-2 ?tt:isPartOf label}, [1.3] {+sss:1-3 ?tt:isPartOf label}, [1.4] {+sss:1-4 ?tt:isPartOf label}, [1.5] {+sss:1-5 ?tt:isPartOf label}, to be continued.
