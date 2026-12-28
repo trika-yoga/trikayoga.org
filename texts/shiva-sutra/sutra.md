@@ -15,8 +15,8 @@ The text contains 3 major parts called *Upaya* {+ss:Upaya .Class label}: *Shambh
 Each *Upaya* contains several texts - *Stanza* {+ss:Stanza .Class label} - that are numbered sequentially and contain the [original] {+tt:original .rdf:Property label} in both Sanskrit and IAST transliteration of the sutra along with its [translation] {+tt:translation .rdf:Property label}.
 
 ## Shambhava Upaya {=ss:shambhava-upaya .ss:Upaya label}
-
 `शाम्भवोपाय` {label @sa} - `Śāmbhavopāya` {label @sa-Latn}  
+
 > Method based on Shiva's viewpoint {comment}. 
 
 Includes stanzas: [1.1] {+sss:1-1 ?tt:isPartOf label}, [1.2] {+sss:1-2 ?tt:isPartOf label}, [1.3] {+sss:1-3 ?tt:isPartOf label}, [1.4] {+sss:1-4 ?tt:isPartOf label}, [1.5] {+sss:1-5 ?tt:isPartOf label}, to be continued.
@@ -30,6 +30,7 @@ Includes stanzas: [1.1] {+sss:1-1 ?tt:isPartOf label}, [1.2] {+sss:1-2 ?tt:isPar
 
 Equates [consciousness] {+ty:terms/cEtanya .ty:Term ?tt:used label} with [self] {+ty:terms/Atman .ty:Term ?tt:used label}.  
 
+This is just a demo of future analysis to be made, but most certainly as separate pass after initial sutra chain conversion.
 ~~~md {tg:analysis}
 [Uses] {=sss:1-1#cEtanya .tg:Usage ?tg:usage label} [caitanyam] {+ty:terms/cEtanya .ty:Term  ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label} case and [also] {=sss:1-1} [uses] {=sss:1-1#Atman .tg:Usage ?tg:usage label} [ātmā] {+ty:terms/Atman .ty:Term ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label}. So together they form an [apposition] {=sss:1-1#apposition .tg:Samanadhikarana label} of [first] {+sss:1-1#cETanya ?tg:used} and [second] {+sss:1-1#Atman ?tg:used} that equates [consciousness] {+ty:terms/cEtanya ?tg:source} with [self] {+ty:terms/Atman ?tg:target}.
 ~~~
