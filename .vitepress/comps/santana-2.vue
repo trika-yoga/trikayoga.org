@@ -14,6 +14,7 @@
 </template>
 
 <script setup>
+import { reactive, ref } from 'vue'
 import santana from './santana.svg?component'
 import vishva from '../../db/'
 

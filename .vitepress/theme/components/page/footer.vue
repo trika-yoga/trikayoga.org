@@ -9,6 +9,7 @@ footer
 
 <script setup>
 import { useData } from 'vitepress'
+import NavLinks from '../nav/links.vue'
 
 const { site } = useData();
 </script>

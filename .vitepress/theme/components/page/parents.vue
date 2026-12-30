@@ -11,7 +11,7 @@ const parents = useParents(route, data)
 <template lang="pug">
 .inline-flex.flex-wrap.justify-start.items-stretch
   a.link(v-for="page in parents", :key="page.url" :href="page.url") 
-    carbon-chevron-right.mr-1
+    span.mr-1= '›'
     span {{ page.frontmatter?.title }}
 </template>
 

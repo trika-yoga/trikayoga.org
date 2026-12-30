@@ -1,5 +1,12 @@
 <script setup>
+import { nextTick } from 'vue'
 import { useData, useRoute } from 'vitepress'
+import TopBar from './components/top-bar.vue'
+import NavBar from './components/nav/bar.vue'
+import PageParents from './components/page/parents.vue'
+import PageList from './components/page/list.vue'
+import PageSiblings from './components/page/siblings.vue'
+import PageFooter from './components/page/footer.vue'
 
 const { site, frontmatter } = useData();
 

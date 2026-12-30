@@ -21,6 +21,7 @@ section.holder.max-w-60ch.mx-auto.my-16
 </template>
 
 <script setup>
+import { reactive, ref } from 'vue'
 import vishva from '../../db/'
 const props = defineProps(['name', 'info', 'no-shadow']);
 

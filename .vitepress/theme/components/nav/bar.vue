@@ -4,7 +4,7 @@
 </template>
 
 <script setup>
-
+import NavLinks from './links.vue'
 </script>
 
 <style scoped>
