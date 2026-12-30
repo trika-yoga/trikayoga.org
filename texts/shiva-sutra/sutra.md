@@ -6,7 +6,7 @@
 
 # Shiva Sutra {=ty:texts/shiva-sutra .prov:Entity label}
 
-The `Sutras about the Good` {comment} called `शिवसूत्राणि` {label @sa} - `śivasūtrāṇi` {label @sa-Latn} in Sanskrit. Authored by [Vasugupta] {+ty:teachers/Vasugupta .prov:Person ?prov:wasAttributedTo label} in [Kashmir] {+ty:places/Kashmir .prov:Location ?prov:atLocation label} approximately around year [825]{ty:approximateYearCreated ^^xsd:gYear}.
+The `Sutras about the Good` {comment} called `शिवसूत्राणि` {label @sa} - `śivasūtrāṇi` {label @sa-Latn} in Sanskrit. Authored by [Vasugupta] {+ty:teachers/Vasugupta .prov:Person ?prov:wasAttributedTo label} in [Kashmir] {+ty:places/Kashmir .prov:Location ?prov:atLocation label} approximately around year [0825]{ty:approximateYearCreated ^^xsd:gYear}.
 
 Based on [Word-by-word English translation by Guru Gabriel Pradiipaka](https://www.sanskrit-trikashaivism.com/en/shiva-sutras-normal-translation-complete-trika-scriptures-non-dual-shaivism-of-kashmir/545) {?seeAlso label}
 
@@ -15,9 +15,7 @@ The text contains 3 major parts called *Upaya* {+ss:Upaya .Class label}: *Shambh
 Each *Upaya* contains several texts - *Stanza* {+ss:Stanza .Class label} - that are numbered sequentially and contain the [original] {+tt:original .rdf:Property label} in both Sanskrit and IAST transliteration of the sutra along with its [translation] {+tt:translation .rdf:Property label}.
 
 ## Stanzas {=ss:stanzas .sh:NodeShape label}
-Every [stanza] {+ss:Stanza ?sh:targetClass} must have a [label] {+#label ?sh:property sh:name}
-
-**Label is the number** {=#label .sh:PropertyShape label} expects a [label] {+label ?sh:path} - exactly [1] {sh:minCount sh:maxCount ^^xsd:integer}.
+Every [stanza] {+ss:Stanza ?sh:targetClass} must have a **Label** {=#label .sh:PropertyShape ?sh:property label} rendering the  exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} [label] {+label ?sh:path} as `Label` {sh:name} of the sutra. [It] {=ss:stanzas} also must have the **Original Devanagari** {=#original .sh:PropertyShape ?sh:property label} that renders [original] {+tt:original ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `Devanagari` {sh:name} of the sutra.  [A stanza] {=ss:stanzas} also must have the **IAST Transcription** {=#transcription .sh:PropertyShape ?sh:property label} that renders [transcript] {+tt:transcription ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `IAST` {sh:name} of the sutra. 
 
 ## Shambhava Upaya {=ss:shambhava-upaya .ss:Upaya label}
 

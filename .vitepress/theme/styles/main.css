@@ -38,46 +38,68 @@ body {
 .content ul {
 	@apply max-w-2xl mx-auto leading-relaxed my-4;
 }
+
 .content em {
 	@apply not-italic text-dark-100/60 dark-text-light-100/60;
 }
+
 .content .header-anchor {
-	@apply text-lg absolute -mx-5  opacity-20;
+	@apply text-lg absolute -mx-5 opacity-20;
 }
 
 .content ul {
 	@apply p-4;
 }
+
 .content li {
 	@apply leading-relaxed py-2 list-inside text-left list-disc;
 }
+
 .content h2 {
 	scroll-snap-align: start;
 	@apply font-bold text-2xl p-1 my-4;
 }
+
 .content h3 {
 	scroll-snap-align: start;
 	@apply font-bold text-xl my-4;
 }
+
 .content hr {
 	@apply my-16 mx-auto bg-dark-100/50 h-1px dark-bg-light-100/50 max-w-xl;
 }
+
 .content img {
 	scroll-snap-align: start;
 	@apply mx-auto rounded-lg shadow-xl my-16;
 }
+
 .content img[alt="no-shadow"] {
 	@apply !shadow-none;
 }
+
 .content table td {
 	@apply p-1;
 }
+
 .content table tr:nth-child(2n) {
 	@apply bg-dark-100/10 dark-bg-light-100/10;
 }
+
+.content table th {
+	font-size: small;
+	opacity: 0.7;
+	text-align: right;
+	width: 6em;
+	user-select: none;
+}
+
 .content table {
 	@apply border-collapse;
+	width: 100%;
+	text-align: left;
 }
+
 .content {
 	@apply hyphens-auto break-words;
 }
@@ -97,19 +119,22 @@ body {
 
 .trans,
 [trans] {
-	@apply text-dark-200/40 dark-text-light-300/40 text-2xl  leading-loose mb-2;
+	@apply text-dark-200/40 dark-text-light-300/40 text-2xl leading-loose mb-2;
 }
 
 .eng,
 [eng] {
 	@apply opacity-90 text-base;
 }
+
 .stanza:hover {
 	@apply shadow-xl;
 }
+
 .stanza .num {
 	@apply flex items-center no-underline cursor-pointer transition-all top-3 right-3 sm-top-3 sm-right-3 duration-600 absolute font-bold text-2xl opacity-10;
 }
+
 .stanza .num.fav::before {
 	display: inline-block;
 	width: 30px;
@@ -118,12 +143,15 @@ body {
 	transform: scale(0.62);
 	content: url("/fav.svg");
 }
+
 .stanza .num.fav {
 	@apply opacity-100;
 }
+
 .stanza:hover .num {
 	@apply opacity-70;
 }
+
 .stanza {
 	scroll-snap-align: start;
 	@apply transition-all max-w-2xl mx-auto relative duration-400 shadow-md p-3 sm-p-8 my-12 bg-light-400 text-left rounded overflow-x-scroll dark-bg-dark-200;
