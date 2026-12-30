@@ -12,22 +12,31 @@ Based on [Word-by-word English translation by Guru Gabriel Pradiipaka](https://w
 
 The text contains 3 major parts called *Upaya* {+ss:Upaya .Class label}: *Shambhava Upaya* {+ss:shambhava-upaya ?tt:isPartOf}, *Shakti Upaya* {+ss:shakti-upaya ?tt:isPartOf}, and *Anava Upaya* {+ss:anava-upaya ?tt:isPartOf}.
 
-Each *Upaya* contains several texts - *Stanza* {+ss:Stanza .Class label} - that are numbered sequentially and contain the [original] {+tt:original .rdf:Property label} in both Sanskrit and IAST transliteration of the sutra along with its [translation] {+tt:translation .rdf:Property label}.
+Each *Upaya* contains several texts - *Stanza* {+ss:Stanza .Class label} - that are numbered sequentially and contain the [devanagari] {+tt:deva .rdf:Property label} in both Sanskrit and IAST transliteration of the sutra along with its [translation] {+tt:translation .rdf:Property label}.
 
 ## Stanzas {=ss:stanzas .sh:NodeShape label}
-Every [stanza] {+ss:Stanza ?sh:targetClass} must have a **Label** {=#label .sh:PropertyShape ?sh:property label} rendering the  exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} [label] {+label ?sh:path} as `Label` {sh:name} of the sutra. [It] {=ss:stanzas} also must have the **Original Devanagari** {=#original .sh:PropertyShape ?sh:property label} that renders [original] {+tt:original ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `Devanagari` {sh:name} of the sutra.  [A stanza] {=ss:stanzas} also must have the **IAST Transcription** {=#transcription .sh:PropertyShape ?sh:property label} that renders [transcript] {+tt:transcription ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `IAST` {sh:name} of the sutra. 
 
-## Shambhava Upaya {=ss:shambhava-upaya .ss:Upaya label}
+Every [stanza] {+ss:Stanza ?sh:targetClass} must have a **Label** {=#label .sh:PropertyShape ?sh:property label} rendering the  exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} [label] {+label ?sh:path} as `Label` {sh:name} of the sutra. 
 
-`शाम्भवोपाय` {label @sa} - `Śāmbhavopāya` {label @sa-Latn}  
+[It] {=ss:stanzas} also must have the **Original Devanagari** {=#devanagari .sh:PropertyShape ?sh:property label} that renders [devanagari] {+tt:deva ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `Devanagari` {sh:name} of the sutra.  
+
+[A stanza] {=ss:stanzas} also must have the **IAST Transcription** {=#iast .sh:PropertyShape ?sh:property label} that renders [transcript] {+tt:iast ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `IAST` {sh:name} of the sutra. 
+
+For double check [a stanza] {=ss:stanzas} also must have the **SLP1 Transcription** {=#slp1 .sh:PropertyShape ?sh:property label} that renders [transcript] {+tt:slp1 ?sh:path} as exactly [1] {sh:minCount sh:maxCount ^^xsd:integer} `SLP1` {sh:name} of the sutra. 
+
+
+## 1. Shambhava Upaya {=ss:SAmBavopAya .ss:Upaya label}
+`शाम्भवोपाय` {tt:deva} - `Śāmbhavopāya` {tt:iast}  
 > Method based on Shiva's viewpoint {comment}. 
 
-Includes stanzas: [1.1] {+sss:1-1 ?tt:isPartOf label}, [1.2] {+sss:1-2 ?tt:isPartOf label}, [1.3] {+sss:1-3 ?tt:isPartOf label}, [1.4] {+sss:1-4 ?tt:isPartOf label}, [1.5] {+sss:1-5 ?tt:isPartOf label}, to be continued.
+Includes stanzas:  [1.3] {+sss:1-3 !tt:isPartOf label}, [1.4] {+sss:1-4 !tt:isPartOf label}, [1.5] {+sss:1-5 !tt:isPartOf label}, to be continued.
 
 ---
 
-### चैतन्यमात्मा ॥१॥ {=sss:1-1 .ss:Stanza tt:original ?tt:startsWith @sa}  
-`Caitanyamātmā ॥1॥` {tt:transcription @sa-Latn}  
+### चैतन्यमात्मा ॥१॥ {=sss:1-1 .ss:Stanza tt:deva ?tt:startsWith}  
+`1.1` {label}  in [Shambhava Upaya] {+ss:SAmBavopAya ?tt:isPartOf}  
+`Caitanyamātmā ॥1॥` {tt:iast}  
+`cEtanyamAtmA ॥1॥` {tt:slp1}
 
 > Consciousness which is omniscient and omnipotent _(caitanyam)_ (is) the Self or true nature of Reality _(ātmā)_. {tt:translation @en}  
 
@@ -38,29 +47,34 @@ This is just a demo of future analysis to be made, but most certainly as separat
 [Uses] {=sss:1-1#cEtanya .tg:Usage ?tg:usage label} [caitanyam] {+ty:terms/cEtanya .ty:Term  ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label} case and [also] {=sss:1-1} [uses] {=sss:1-1#Atman .tg:Usage ?tg:usage label} [ātmā] {+ty:terms/Atman .ty:Term ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label}. So together they form an [apposition] {=sss:1-1#apposition .tg:Samanadhikarana label} of [first] {+sss:1-1#cETanya ?tg:used} and [second] {+sss:1-1#Atman ?tg:used} that equates [consciousness] {+ty:terms/cEtanya ?tg:source} with [self] {+ty:terms/Atman ?tg:target}.
 ~~~
 
-### ज्ञानं बन्धः ॥२॥ {=sss:1-2 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
-`Jñānaṁ bandhaḥ ॥2॥` {tt:transcription @sa-Latn}  
+### ज्ञानं बन्धः ॥२॥ {=sss:1-2 .ss:Stanza ?tt:isFollowedBy tt:deva}  
+`1.2` {label} in [Shambhava Upaya] {+ss:SAmBavopAya ?tt:isPartOf}  
+`Jñānaṁ bandhaḥ ॥2॥` {tt:iast}  
+`jYAnaṁ banDaH ॥2॥` {tt:slp1}
 
 > The (limited or contracted) knowledge _(jñānam)_ (is) bondage _(bandhaḥ)_. {tt:translation @en}   
 
 Mentions [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and [bondage] {+ty:terms/banDa .ty:Term ?tt:used}.  
 
-### योनिवर्गः कलाशरीरम् ॥३॥ {=sss:1-3 .ss:Stanza  ?tt:isFollowedBy tt:original @sa}  
-`Yonivargaḥ kalāśarīram ॥3॥` {tt:transcription @sa-Latn}  
+### योनिवर्गः कलाशरीरम् ॥३॥ {=sss:1-3 .ss:Stanza  ?tt:isFollowedBy tt:deva}  
+`Yonivargaḥ kalāśarīram ॥3॥` {tt:iast}  
+`yonivargaH kalASarIram ॥3॥` {tt:slp1}
 
 > The source _(yoni)_ (and her) progeny _(vargaḥ)_, (along with) that whose form _(śarīram)_ is activity _(kalā)_ (are also bondage). {tt:translation @en}  
 
 Mentions [source] {+ty:terms/yoni .ty:Term ?tt:used}, [progeny] {+ty:terms/varga .ty:Term ?tt:used}, [body] {+ty:terms/SarIra .ty:Term ?tt:used}, and [activity] {+ty:terms/kalA .ty:Term ?tt:used}.  
 
-### ज्ञानाधिष्ठानं मातृका ॥४॥ {=sss:1-4 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
-`Jñānādhiṣṭhānaṁ mātṛkā ॥4॥` {tt:transcription @sa-Latn}  
+### ज्ञानाधिष्ठानं मातृका ॥४॥ {=sss:1-4 .ss:Stanza ?tt:isFollowedBy tt:deva}  
+`Jñānādhiṣṭhānaṁ mātṛkā ॥4॥` {tt:iast}  
+`jYAnADizWAnaṁ mAtfkA ॥4॥` {tt:slp1}
 
 > The basis _(adhiṣṭhānam)_ of the (limited and contracted) knowledge _(jñāna)_ (is) the un-understood Mother _(mātṛkā)_. {tt:translation @en}
 
 Explains connection between [knowledge] {+ty:terms/jYAna .ty:Term ?tt:used} and its [basis] {+ty:terms/aDizWAna .ty:Term ?tt:used} - [matrika] {+ty:terms/mAtfkA .ty:Term ?tt:used}.
 
-### उद्यमो भैरवः ॥५॥  {=sss:1-5 .ss:Stanza ?tt:isFollowedBy tt:original @sa}  
-`Udyamo bhairavaḥ ॥5॥` {tt:transcription @sa-Latn}  
+### उद्यमो भैरवः ॥५॥  {=sss:1-5 .ss:Stanza ?tt:isFollowedBy tt:deva @sa-Deva}  
+`Udyamo bhairavaḥ ॥5॥` {tt:iast}  
+`udyamo BEravaH ॥5॥` {tt:slp1}
 
 > Bhairava --Supreme Being-- _(bhairavaḥ)_ (is) a sudden flash or elevation of divine Consciousness _(udyamaḥ)_. {tt:translation @en}
 

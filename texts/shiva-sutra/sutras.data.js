@@ -7,6 +7,6 @@ export default {
         const text = fs.readFileSync(fileURLToPath(new URL('./sutra.md', import.meta.url)), 'utf-8')
         const { records } = evaluate({ text })
 
-        return recordTable(records['https://trikayoga.org/texts/shiva-sutra/stanzas'])
+        return Object.values(records['https://trikayoga.org/texts/shiva-sutra/stanzas']).map(record => recordTable(record)).join('<br/>')
     }
 }
