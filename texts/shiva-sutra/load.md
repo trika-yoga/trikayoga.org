@@ -8,8 +8,9 @@ date: 2025-10-24
 ---
 
 <script setup>
-import {data} from './sutras.data.js'
-
+import StanzaRender from './StanzaRender.vue'
 </script>
 
-<article v-html="data"></article>
+<StanzaRender />
+
+

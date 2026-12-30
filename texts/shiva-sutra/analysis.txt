@@ -1,0 +1,5 @@
+This is just a demo of future analysis to be made, but most certainly as separate pass after initial sutra chain conversion.
+
+~~~md {tg:analysis}
+[Uses] {=sss:1-1#cEtanya .tg:Usage ?tg:usage label} [caitanyam] {+ty:terms/cEtanya .ty:Term  ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label} case and [also] {=sss:1-1} [uses] {=sss:1-1#Atman .tg:Usage ?tg:usage label} [ātmā] {+ty:terms/Atman .ty:Term ?tg:subject label} in [nominative] {+tg:prathamA ?tg:hasCase label}. So together they form an [apposition] {=sss:1-1#apposition .tg:Samanadhikarana label} of [first] {+sss:1-1#cETanya ?tg:used} and [second] {+sss:1-1#Atman ?tg:used} that equates [consciousness] {+ty:terms/cEtanya ?tg:source} with [self] {+ty:terms/Atman ?tg:target}.
+~~~

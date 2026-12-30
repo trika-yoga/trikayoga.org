@@ -7,6 +7,7 @@ import generateMeta from 'vitepress-pages/head'
 import { createWriteStream } from 'node:fs'
 import { resolve } from 'node:path'
 import { SitemapStream } from 'sitemap'
+import { defineConfig } from "vitepress";
 
 const links = []
 
@@ -29,7 +30,7 @@ const meta = {
   umamiScript: "https://stat.defucc.me/script.js"
 };
 
-import { defineConfig } from "vitepress";
+
 export default defineConfig({
   title: meta.title,
   description: meta.description,
@@ -39,6 +40,7 @@ export default defineConfig({
     repo: "",
     logo: "/img/sadvidya.svg",
   },
+  srcExclude: ['**/*.graph.md'],
   markdown: {
     config: (md) => {
       // md.use(mdClass);
