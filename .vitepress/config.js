@@ -1,6 +1,3 @@
-import mdLinks from "markdown-it-external-links";
-
-import mdSup from "markdown-it-sup";
 import mdContainer from "markdown-it-container";
 
 import { createWriteStream } from 'node:fs'
@@ -77,8 +74,6 @@ export default defineConfig({
   srcExclude: ['**/*.graph.md'],
   markdown: {
     config: (md) => {
-      // md.use(mdClass);
-      md.use(mdSup);
       md.use(mdContainer, "stanza", {
         render: function (tokens, idx) {
           var m = tokens[idx].info.trim().match(/^stanza\s+(.*)$/);
@@ -96,9 +91,6 @@ export default defineConfig({
             return "</div>\n";
           }
         },
-      });
-      md.use(mdLinks, {
-        internalDomains: ["localhost", "trikayoga.org"],
       });
     },
   },
