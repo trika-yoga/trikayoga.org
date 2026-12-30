@@ -1,32 +1,27 @@
 <script setup>
 import { useData, useRoute } from 'vitepress'
-import { langs } from './composables/langs.js'
-import { useFav } from './composables/favs.js'
 
 const { site, frontmatter } = useData();
 
-const { favs, mount } = useFav()
-
 const route = useRoute();
+
+function scrollToHash() {
+  nextTick(() => {
+    let block = document.getElementById(route.hash?.slice(1))
+    block?.scrollIntoView()
+  })
+}
 </script>
 
 
 <template lang="pug">
-.page(
-  :class=`{
-    'no-sans': !langs.sans,
-    'no-trans': !langs.trans,
-    'no-words': !langs.words,
-    'no-text': !langs.text,
-    'no-eng': !langs.eng,
-  }`
-) 
+.page 
   .header
     top-bar
     nav-bar
 
 
-  transition(name="fade" mode="out-in" @after-enter="mount()")
+  transition(name="fade" mode="out-in" @after-enter="scrollToHash()")
     .content(:key="route?.path")
       header.mb-8
         page-parents
@@ -39,7 +34,6 @@ const route = useRoute();
       
   page-siblings(:key="route?.path")
   page-footer
-  panel-dock
 </template>
 
 

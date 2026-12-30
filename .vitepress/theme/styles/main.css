@@ -135,19 +135,6 @@ body {
 	@apply flex items-center no-underline cursor-pointer transition-all top-3 right-3 sm-top-3 sm-right-3 duration-600 absolute font-bold text-2xl opacity-10;
 }
 
-.stanza .num.fav::before {
-	display: inline-block;
-	width: 30px;
-	height: 30px;
-	right: 2rem;
-	transform: scale(0.62);
-	content: url("/fav.svg");
-}
-
-.stanza .num.fav {
-	@apply opacity-100;
-}
-
 .stanza:hover .num {
 	@apply opacity-70;
 }
@@ -159,19 +146,4 @@ body {
 
 a {
 	@apply underline;
-}
-
-.no-sans .sans,
-.no-sans [sans],
-.no-trans .trans,
-.no-trans [trans],
-.no-words em,
-.no-eng .eng,
-.no-eng [eng],
-.no-text p:not([eng]) {
-	@apply hidden;
-}
-
-.star {
-	color: #ffce03;
 }

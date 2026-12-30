@@ -1,6 +1,6 @@
 <script setup>
 import { useRoute } from 'vitepress'
-import { usePages, cleanLink } from 'vitepress-pages';
+import { usePages } from '../../composables/pages.js'
 import { data } from '../../../../pages.data';
 
 const { siblings, parents } = usePages(useRoute(), data)

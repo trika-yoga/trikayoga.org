@@ -1,7 +1,7 @@
 <script setup>
 import { useRoute, withBase } from 'vitepress'
 import { data } from '../../../../pages.data';
-import { usePages, cleanLink } from 'vitepress-pages';
+import { usePages, cleanLink } from '../../composables/pages.js';
 
 const route = useRoute()
 
