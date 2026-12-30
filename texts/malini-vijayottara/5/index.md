@@ -2,6 +2,7 @@
 title: Глава 5
 description: Малини виджайоттара тантра
 tags: malini
+order: 860
 date: 2020-10-10
 ---
 

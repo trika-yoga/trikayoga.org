@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 sans: दृश्यं शरीरम्
 trans: Dṛśyaṁ śarīram
 tags: vim-1
+order: 550
 date: 2021-02-13
 ---
 

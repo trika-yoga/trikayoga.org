@@ -2,6 +2,7 @@
 title: Глава 6
 description: Малини виджайоттара тантра
 tags: malini
+order: 870
 date: 2020-10-01
 ---
 ::: stanza 6.1

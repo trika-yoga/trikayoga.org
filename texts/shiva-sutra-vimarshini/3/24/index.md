@@ -2,6 +2,7 @@
 title: 'Афоризм 24'
 description: Шива сутра вимаршини. Глава 3.
 tags: vim-3
+order: 710
 date: 2021-01-27
 ---
 

@@ -2,6 +2,7 @@
 title: Глава 8
 description: Малини виджайоттара тантра
 tags: malini
+order: 890
 date: 2020-09-20
 ---
 

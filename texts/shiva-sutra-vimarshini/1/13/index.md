@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 sans: इच्छाशक्तिरुमा कुमारी
 trans: Icchāśaktirumā kumārī
 tags: vim-1
+order: 540
 date: 2021-02-14
 ---
 

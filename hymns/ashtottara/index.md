@@ -3,6 +3,7 @@ title: Шива аштоттара шатанама стотра
 description: Стовосьмиимённое восхваление Шивы
 sans: श्रीशिवाष्टोत्तर शतनामस्तोत्रम्
 trans: śrīśivāṣṭottara śatanāmastotram
+order: 400
 date: 2021-03-04
 tags: hymn
 ---

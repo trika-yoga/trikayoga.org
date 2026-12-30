@@ -4,6 +4,7 @@ tags: mantra
 sans: ॐ नमः शिवाय गुरवे
 trans: Oṃ namaḥ śivāya gurave
 description: Mantra to Śiva as the all-pervading Guru
+order: 410
 date: 2021-03-03
 ---
 

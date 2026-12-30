@@ -5,5 +5,6 @@ tags: main
 sans: मन्त्रः
 trans: mantraḥ
 list: mantra
+order: 200
 date: 2021-07-01
 ---

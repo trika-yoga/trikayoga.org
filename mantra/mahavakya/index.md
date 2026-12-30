@@ -4,6 +4,7 @@ description: Great Sayings of the Upanishads
 sans: महावाक्य
 trans: Mahāvākya
 tags: mantra
+order: 360
 date: 2021-03-20
 
 ---

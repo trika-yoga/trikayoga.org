@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 sans: हृदये चित्तसङ्घट्टाद्दृश्यस्वापदर्शनम्
 trans: Hṛdaye cittasaṅghaṭṭāddṛśyasvāpadarśanam
 tags: vim-1
+order: 560
 date: 2021-02-12
 ---
 

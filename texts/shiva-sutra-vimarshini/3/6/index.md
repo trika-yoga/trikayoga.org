@@ -2,6 +2,7 @@
 title: 'Афоризм 6'
 description: Шива сутра вимаршини. Глава 3.
 tags: vim-3
+order: 610
 date: 2021-02-07
 ---
 

@@ -5,6 +5,7 @@ toc: true
 tags: vim-1
 sans: चैतन्यमात्मा
 trans: Caitanyamātmā
+order: 440
 date: 2021-02-24
 ---
 

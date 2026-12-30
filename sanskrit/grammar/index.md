@@ -1,6 +1,7 @@
 ---
 title: Sanskrit alphabet
 description: Varnamala
+order: 150
 date: 2022-06-16
 tags: sanskrit
 ---

@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 sans: विस्मयो योगभूमिकाः
 trans: Vismayo yogabhūmikāḥ
 tags: vim-1
+order: 530
 date: 2021-02-15
 ---
 

@@ -2,6 +2,7 @@
 title: Pavamana Mantra
 description: Ancient mantra first appearing in the Bṛhadāraṇyaka Upaniṣad (1.3.28)
 tags: mantra
+order: 220
 date: 2021-06-25
 sans: पवमान मन्त्र
 trans: pavamāna mantra

@@ -4,6 +4,7 @@ description: 30 сентября 1828, Бенгалия — 26 сентября,
 sans: रामकृष्ण परमहंस
 trans: śyāmācaraṇa lāhiṛī
 tags: advaita-teachers
+order: 130
 date: 2022-07-01
 cover: /img/teachers/Lahiri-Mahasaya-2.png
 ---

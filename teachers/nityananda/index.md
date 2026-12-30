@@ -4,6 +4,7 @@ description: ноябрь-декабрь, 1897 – 8 августа 1961, Ган
 sans: भगवन् नित्यानन्द
 trans: bhagavan nityānanda
 tags: teachers
+order: 100
 date: 2022-08-02
 cover: /img/teachers/nityananda-15.jpg
 ---

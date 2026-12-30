@@ -3,6 +3,7 @@ title: Учителя недвойственности
 description: Адвайта веданта и близкие традиции
 list: advaita-teachers
 cover: /img/Raja_Ravi_Varma_-_Sankaracharya.jpg
+order: 810
 date: 2021-01-01
 ---
 

@@ -5,6 +5,7 @@ toc: true
 tags: vim-1
 sans: उद्यमो भैरवः
 trans: Udyamo bhairavaḥ
+order: 480
 date: 2021-02-20
 ---
 

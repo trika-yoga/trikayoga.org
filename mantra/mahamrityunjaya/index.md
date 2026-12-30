@@ -4,6 +4,7 @@ description: Mantra of the Great Conqueror of Death. First encountered in the Ri
 sans: महामृत्युंजय मंत्र
 trans: mahāmṛtyuṃjaya mantra
 tags: mantra
+order: 380
 date: 2021-03-08
 ---
 

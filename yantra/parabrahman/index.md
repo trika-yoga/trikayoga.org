@@ -1,5 +1,6 @@
 ---
 title: Parabrahman
+order: 370
 date: 2021-03-14
 tags: yantra
 cover: /img/parabrahman.png

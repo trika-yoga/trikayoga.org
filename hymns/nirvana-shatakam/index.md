@@ -3,6 +3,7 @@ title: Нирвана Шаткам
 description: Шестистишие об Освобождении
 sans: निर्वाणषट्कम्
 trans: Nirvāṇaṣatkam
+order: 70
 date: 2024-05-27
 tags: hymn
 ---

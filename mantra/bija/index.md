@@ -4,6 +4,7 @@ description: Seed mantra
 sans: बीजामन्त्
 trans: bīja-mantra
 tags: mantra
+order: 650
 date: 2021-02-03
 
 ---

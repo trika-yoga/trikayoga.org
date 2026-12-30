@@ -5,6 +5,7 @@ toc: true
 tags: vim-1
 sans: ज्ञानाधिष्ठानं मातृका
 trans: Jñānādhiṣṭhānaṁ mātṛkā
+order: 470
 date: 2021-02-21
 ---
 

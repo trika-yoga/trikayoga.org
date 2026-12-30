@@ -5,6 +5,7 @@ toc: true
 tags: vim-1
 sans: ज्ञानं बन्धः
 trans: Jñānaṁ bandhaḥ
+order: 450
 date: 2021-02-23
 ---
 

@@ -2,6 +2,7 @@
 title: 'Афоризм 8'
 description: Шива сутра вимаршини. Глава 2.
 tags: vim-2
+order: 650
 date: 2021-02-03
 ---
 

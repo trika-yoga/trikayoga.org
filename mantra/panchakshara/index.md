@@ -4,6 +4,7 @@ description: The Five-Syllable Mantra
 sans: पञ्चक्षरमन्त्र
 trans: pañcakṣaramantra
 tags: mantra
+order: 330
 date: 2021-04-05
 ---
 

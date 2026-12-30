@@ -4,6 +4,7 @@ description: 16 мая 1908 – 2 октября 1982, Ганешпури
 sans: स्वामि मुक्तानन्द​
 trans: svāmi muktānanda
 tags: teachers
+order: 90
 date: 2022-08-20
 cover: /img/teachers/muktananda-12.jpg
 ---

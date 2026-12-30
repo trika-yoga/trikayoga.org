@@ -4,6 +4,7 @@ description: Appears in the Mahānārāyaṇa Upaniṣad (10.17), which is part 
 sans: शिव गायत्री मन्त्र
 trans: śiva gāyatrī mantra
 tags: mantra
+order: 60
 date: 2025-08-13
 ---
 

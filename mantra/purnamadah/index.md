@@ -4,6 +4,7 @@ description: Appears in the Bṛhadāraṇyaka Upaniṣad (5.1.1), which is part
 sans: पूर्णमदः पूर्णमिदं मंत्र
 trans: pūrṇamadaḥ pūrṇamidaṃ mantra
 tags: mantra
+order: 260
 date: 2021-05-06
 ---
 

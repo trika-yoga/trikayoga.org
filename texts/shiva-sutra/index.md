@@ -4,6 +4,7 @@ description: Sutras about the Good
 sans: शिवसूत्रा
 trans: śivasūtrā
 tags: text
+order: 10
 date: 2026-01-07
 ---
 

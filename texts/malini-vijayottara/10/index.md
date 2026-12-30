@@ -2,6 +2,7 @@
 title: Глава 10
 description: Малини виджайоттара тантра
 tags: malini
+order: 910
 date: 2020-09-01
 ---
 

@@ -4,6 +4,7 @@ description: Ajapa japa — the natural mantra of breath
 sans: अजप जप
 trans: ajapa japa
 tags: mantra
+order: 240
 date: 2021-06-04
 ---
 

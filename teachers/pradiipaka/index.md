@@ -4,6 +4,7 @@ description: 1964 г. – настоящее время, Москва
 sans: गब्रिएल् प्रदीपक
 trans: Gabriel Pradīpaka
 tags: teachers
+order: 100
 date: 2022-08-02
 cover: /img/teachers/pradiipaka-3.jpeg
 ---

@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 tags: vim-1
 sans: ज्ञानं जाग्रत्
 trans: Jñānaṁ jāgrat
+order: 510
 date: 2021-02-17
 ---
 

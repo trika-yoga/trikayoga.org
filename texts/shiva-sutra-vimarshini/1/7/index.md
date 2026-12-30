@@ -5,6 +5,7 @@ toc: true
 tags: vim-1
 sans: जाग्रत्स्वप्नसुषुप्तभेदे तुर्याभोगसम्भवः
 trans: Jāgratsvapnasuṣuptabhede turyābhogasambhavaḥ
+order: 500
 date: 2021-02-18
 ---
 

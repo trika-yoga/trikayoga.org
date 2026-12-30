@@ -2,6 +2,7 @@
 title: Глава 7
 description: Малини виджайоттара тантра
 tags: malini
+order: 880
 date: 2020-09-30
 ---
 ::: stanza 7.1

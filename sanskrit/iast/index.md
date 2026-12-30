@@ -1,5 +1,6 @@
 ---
 title: IAST Transliteration
+order: 60
 date: 2025-08-13
 tags: sanskrit
 ---

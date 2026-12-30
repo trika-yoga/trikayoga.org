@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 sans: शुद्धतत्त्वसन्धानाद्वापशुशक्तिः
 trans: Śuddhatattvasandhānādvāpaśuśaktiḥ
 tags: vim-1
+order: 570
 date: 2021-02-11
 ---
 

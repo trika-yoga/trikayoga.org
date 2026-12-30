@@ -4,6 +4,7 @@ description: Verse from the Yajurveda, one of the most renowned ārtis
 sans: शिवध्यानमन्त्र
 trans: śivadhyānamantra
 tags: mantra
+order: 330
 date: 2021-04-05
 ---
 

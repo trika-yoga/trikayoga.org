@@ -4,6 +4,7 @@ description: Root Mantra
 sans: मूल मन्त्र
 trans: mūla mantra
 tags: mantra
+order: 340
 date: 2021-04-02
 
 ---

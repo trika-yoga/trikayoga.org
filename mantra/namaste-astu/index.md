@@ -4,6 +4,7 @@ description: Salutations to the Lord
 sans: नमस्ते अस्तु भगवन्
 trans: namaste astu bhagavan
 tags: mantra
+order: 310
 date: 2021-04-25
 ---
 

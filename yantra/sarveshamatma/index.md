@@ -1,6 +1,7 @@
 ---
 title: Sarveshamatma
 tags: yantra
+order: 780
 date: 2021-01-15
 cover: /img/sarveshamatma.svg
 sans: सर्वेषामात्मा

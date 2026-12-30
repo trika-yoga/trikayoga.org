@@ -3,6 +3,7 @@ title: Шива шадакшара стотра
 description: Гимн шести слогам мантры Шивы
 sans: श्रीशिवषडक्षरस्तोत्रम्
 trans: śrīśivaṣaḍakṣarastotram
+order: 230
 date: 2021-06-06
 tags: hymn
 ---

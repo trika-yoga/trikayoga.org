@@ -5,6 +5,7 @@ sans: स्वामी सत्यानन्द सरस्वती
 trans: svāmī satyānanda sarasvatī
 tags: advaita-teachers
 cover: /img/teachers/Swami-Satyananda-H7,5cm_Q1.jpg
+order: 140
 date: 2022-06-30
 ---
 

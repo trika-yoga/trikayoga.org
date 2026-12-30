@@ -4,6 +4,7 @@ description: Зажги мой светильник от твоего свети
 tags: song
 sans: ज्योत से ज्योत
 trans: jyota se jyota
+order: 650
 date: 2021-02-03
 ---
 

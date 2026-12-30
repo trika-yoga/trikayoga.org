@@ -3,6 +3,7 @@ title: Sanskrit
 tags: main
 description: Sanskrit study
 list: sanskrit
+order: 320
 date: 2021-04-20
 links:
   - title: Sanskrit and Trika Shaivism by Guru Gabriel Pradiipaka

@@ -4,6 +4,7 @@ description: The mantra of the five Brahmas - five aspects of Shiva, governing c
 sans: पञ्चब्रह्मा मन्त्र
 trans: pañcabrahmā mantra
 tags: mantra
+order: 300
 date: 2021-04-30
 ---
 

@@ -4,6 +4,7 @@ description: First encountered in verse 24 of chapter 4 in the Bhagavad Gita
 sans: ब्रह्मार्पणं मन्त्र
 trans: brahmārpaṇaṁ mantra
 tags: mantra
+order: 250
 date: 2021-06-01
 ---
 

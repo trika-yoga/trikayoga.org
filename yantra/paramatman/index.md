@@ -1,6 +1,7 @@
 ---
 title: Paramatman
 tags: yantra
+order: 190
 date: 2021-07-02
 cover: /img/paramatman.png
 sans: परमात्मन्

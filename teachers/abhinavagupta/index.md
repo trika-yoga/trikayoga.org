@@ -4,6 +4,7 @@ description: ок. 950 – 1016, Кашмир
 sans: अभिनवगुप्त
 trans: abhinavagupta
 tags: teachers
+order: 110
 date: 2022-07-20
 cover: /img/teachers/Abhinavagupta.jpg
 ---

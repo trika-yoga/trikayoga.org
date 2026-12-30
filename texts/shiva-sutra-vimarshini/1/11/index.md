@@ -4,6 +4,7 @@ description: Шива сутра вимаршини. Глава 1.
 tags: vim-1
 sans: त्रितयभोक्ता वीरेशः
 trans: Tritayabhoktā vīreśaḥ
+order: 520
 date: 2021-02-16
 ---
 

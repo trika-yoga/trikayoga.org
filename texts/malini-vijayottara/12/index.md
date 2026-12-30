@@ -2,6 +2,7 @@
 title: Глава 12
 description: Малини виджайоттара тантра
 tags: malini
+order: 930
 date: 2020-08-20
 ---
 

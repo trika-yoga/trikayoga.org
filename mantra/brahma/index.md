@@ -4,6 +4,7 @@ description: 'Initiation and rules of recitation are described in detail in the 
 trans: 'brahma mantra'
 sans: 'ब्रह्म मंत्र'
 tags: mantra
+order: 560
 date: 2021-02-12
 
 ---

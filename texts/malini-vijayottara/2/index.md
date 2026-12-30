@@ -2,6 +2,7 @@
 title: Глава 2
 description: Малини виджайоттара тантра
 tags: malini
+order: 830
 date: 2020-11-01
 ---
 

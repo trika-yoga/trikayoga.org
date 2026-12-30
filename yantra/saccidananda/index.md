@@ -1,6 +1,7 @@
 ---
 title: Saccidananda
 tags: yantra
+order: 170
 date: 2021-09-26
 cover: /img/sat.svg
 sans: सत् चित् आनन्द

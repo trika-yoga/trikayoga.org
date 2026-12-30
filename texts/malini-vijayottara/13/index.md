@@ -2,6 +2,7 @@
 title: Глава 13
 description: Малини виджайоттара тантра
 tags: malini
+order: 940
 date: 2020-08-10
 ---
 

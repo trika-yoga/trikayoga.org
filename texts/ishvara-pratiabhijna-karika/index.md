@@ -3,6 +3,7 @@ title: Īśvarapratyabhijñākārikā
 description:  Core text of Pratiabhijna school of Trika
 sans: ईश्वरप्रत्यभिज्ञाकारिका 
 tags: text
+order: 30
 date: 2026-01-03
 ---
 

@@ -5,6 +5,7 @@ toc: true
 tags: vim-1
 sans: शक्तिचक्रसन्धाने विश्वसंहारः
 trans: Śakticakrasandhāne viśvasaṁhāraḥ
+order: 490
 date: 2021-02-19
 ---
 
