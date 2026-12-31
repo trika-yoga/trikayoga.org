@@ -1,0 +1,1 @@
+import{D as e,E as t,N as n,t as r}from"./chunks/framework.CYhjp5AV.js";var i=JSON.parse(`{"title":"Trika Yoga","description":"","frontmatter":{},"headers":[],"relativePath":"README.md","filePath":"README.md"}`),a={name:`README.md`};function o(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e("",3)]])}var s=r(a,[[`render`,o]]);export{i as __pageData,s as default};
