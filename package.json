@@ -22,7 +22,6 @@
 	"main": "index.js",
 	"scripts": {
 		"build": "vitepress build ",
-		"deploy": "sh deploy.sh",
 		"dev": "vitepress dev ",
 		"serve": "vitepress serve --port 5050"
 	},
